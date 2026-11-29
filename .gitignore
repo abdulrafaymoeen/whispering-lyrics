@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+dist
+*.log
+.DS_Store
+.env*
+!.env.example
+.devin/config.local.json
+models/
+cache/
+workspace/
+uploads/
+outputs/
+tsconfig.tsbuildinfo
+ffmpeg-*-full_build/
