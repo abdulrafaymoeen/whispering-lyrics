@@ -26,3 +26,7 @@ The editor saves session information, original filenames, and lyrics in browser 
 ## Author
 
 AbdulRafay Moeen built Whispering Lyrics using an AI-assisted development workflow.
+
+## License
+
+Free for personal use and testing. Commercial use requires prior written permission. [Console Personal Use License](LICENSE)
