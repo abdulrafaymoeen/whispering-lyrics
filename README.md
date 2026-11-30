@@ -2,11 +2,15 @@
 
 # Whispering Lyrics
 
+**Project date** · July 2026
+
 **Working legacy prototype**
 
 Whispering Lyrics is a browser editor for timing lyrics to recorded audio and preparing lyric videos. It uses Next.js, React, Whisper via Transformers.js, and FFmpeg.
 
-## Local setup
+![Whispering Lyrics editor](docs/screenshot.png)
+
+## Run locally
 
 Install Node.js 22 or newer and make `ffmpeg` and `ffprobe` available on your `PATH`. You can also set `FFMPEG_PATH` and `FFPROBE_PATH` to point to local binaries.
 
@@ -15,7 +19,7 @@ npm ci
 npm run dev
 ```
 
-Open [the local editor](http://127.0.0.1:3000/). The server is intended for one person on their own machine. It does not have account authentication for sharing over a network.
+Open [the local editor](http://127.0.0.1:3000/). Add an audio track, paste one lyric per line, and use Whisper to suggest line timings. Adjust them on the timeline, choose a background and style, and export the video. The local server is designed for one person.
 
 Whisper can download model files from Hugging Face on first use. The app processes the audio locally. Google Fonts are disabled by default, so some presets use fallback fonts. To enable remote fonts, copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_ENABLE_GOOGLE_FONTS=true`.
 
